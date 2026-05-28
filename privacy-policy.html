@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Forge75</title>
+</head>
+<body style="font-family: -apple-system, system-ui, sans-serif; max-width: 720px; margin: 0 auto; padding: 2rem; line-height: 1.7; color: #1a1a1a;">
+
+  <p style="background: #fff8e1; border-left: 4px solid #f0b429; padding: 0.75rem 1rem; border-radius: 4px; font-size: 0.9rem;">
+    This document is a practical draft. The operator should have it reviewed by a qualified lawyer before publishing.
+  </p>
+
+  <h1 style="font-size: 1.8rem; margin-top: 2rem;">Privacy Policy</h1>
+  <p style="color: #555; font-size: 0.95rem;">Effective date: May 27, 2026</p>
+
+  <h2 style="font-size: 1.2rem; margin-top: 2rem;">1. Who We Are</h2>
+  <p>
+    Forge75 is operated by <strong>Mattty Jarvis</strong>, a sole proprietor based in British Columbia, Canada. When this policy refers to "we", "us", or "the operator", it means that individual. If you have any privacy-related questions or concerns, you can reach our privacy officer at <a href="mailto:matttyjarvis2000@icloud.com" style="color: #2563eb;">matttyjarvis2000@icloud.com</a>.
+  </p>
+  <p>
+    We are subject to the federal <em>Personal Information Protection and Electronic Documents Act</em> (PIPEDA), British Columbia's <em>Personal Information Protection Act</em> (PIPA), and — to the extent it applies to Quebec residents — <em>Law 25</em> (Act respecting the protection of personal information in the private sector, as amended). We take those obligations seriously and have written this policy in plain language to reflect how we actually handle your data.
+  </p>
+
+  <h2 style="font-size: 1.2rem; margin-top: 2rem;">2. What We Collect and Why</h2>
+  <p>
+    We collect the minimum information necessary to run the app. Here is an honest account of what that means in practice.
+  </p>
+  <p>
+    <strong>Account information via Apple Sign-In.</strong> When you create an account, Apple passes us a stable user identifier, and optionally your first name and email address (you choose whether to share those during the Apple Sign-In flow). We use this to identify your account and, if you provide it, to personalise a greeting in the app. We do not use your email address for marketing.
+  </p>
+  <p>
+    <strong>Daily activity logs.</strong> The core function of the app is tracking your progress through the Forge75 challenge. To do that we record, for each day: whether each of the six daily tasks was completed (workouts, water intake, dietary adherence, reading, and progress photo). For workouts we store whether a session was at least 45 minutes and whether it was outdoors. For water we store a cup count. For reading we store a page count. For the progress photo we store only a <em>timestamp</em> indicating that a photo was taken — the actual image bytes are stored exclusively on your device and are never transmitted to our servers.
+  </p>
+  <p>
+    <strong>Supplement tracking.</strong> If you choose to use the supplement-reminder feature, we store the names of your supplements and the times you want to be reminded. This information is treated as personal health information.
+  </p>
+  <p>
+    <strong>Streak and credit data.</strong> We store your current streak count, your subscription tier, and any service credit balance you have accumulated. This is necessary to price your subscription correctly and to apply earned credits to future renewals.
+  </p>
+  <p>
+    <strong>Crash reports.</strong> We use Sentry, a third-party crash-reporting service, to receive anonymised error reports when the app crashes. These reports may contain device type, OS version, and a stack trace. They do not contain any of your personal activity data. Sentry's own privacy policy governs their handling of crash data.
+  </p>
+  <p>
+    <strong>What we do not collect.</strong> We do not collect advertising identifiers (IDFA or GAID). We do not run third-party advertising networks. We do not collect location data. We do not access your contacts, calendar, microphone, or any sensor beyond the camera (used only when you explicitly initiate a progress photo in-app).
+  </p>
+
+  <h2 style="font-size: 1.2rem; margin-top: 2rem;">3. How and Where Your Data Is Stored</h2>
+  <p>
+    By default, all of your data is stored locally on your device using an encrypted key-value store (MMKV). No server is involved unless you explicitly opt in to cloud sync.
+  </p>
+  <p>
+    If you choose to enable cloud sync, your activity logs, supplement data, and account information are replicated to our backend, which runs on Supabase in the <strong>US East (Northern Virginia)</strong> region, hosted on Amazon Web Services infrastructure. This means your personal information is transferred to and stored in the United States, a jurisdiction outside Canada. Under PIPEDA section 4.1.3, we are required to disclose this cross-border transfer; by enabling cloud sync you acknowledge and consent to it. We have selected Supabase because it provides row-level security policies that ensure your data is accessible only to you.
+  </p>
+  <p>
+    As noted above, progress photo image bytes are never transferred off your device under any circumstances. Only the metadata timestamp is synced if cloud sync is active.
+  </p>
+
+  <h2 style="font-size: 1.2rem; margin-top: 2rem;">4. Health Data and Sensitive Information</h2>
+  <p>
+    Under PIPEDA, certain categories of personal information — including health and activity data — are considered sensitive and deserve heightened protection. The activity logs we collect (workouts, water intake, dietary information, supplement usage) fall into this category.
+  </p>
+  <p>
+    We will not sync your health-related activity data to our servers until you have given explicit, informed consent in the app. That consent is captured via a checkbox you must actively tick during or after onboarding; the exact moment you give consent is recorded as a timestamp. You can withdraw that consent at any time by disabling cloud sync in your profile settings, which stops future syncing and, on your request, triggers deletion of any data already on the server.
+  </p>
+
+  <h2 style="font-size: 1.2rem; margin-top: 2rem;">5. Data Retention and Deletion</h2>
+  <p>
+    We keep your data for as long as you have an active account. If you delete your account — via the "Delete Account" option in the app's profile settings — all records associated with your user ID are permanently removed from our servers immediately. This includes your profile, all daily logs, supplement records, and credit history. The deletion is irreversible; we do not retain backup copies of deleted accounts. Data that remains only on your device (including photo images) is cleared when you delete the app.
+  </p>
+
+  <h2 style="font-size: 1.2rem; margin-top: 2rem;">6. Your Rights</h2>
+  <p>
+    Depending on your province of residence, you have a meaningful set of rights over your personal information, and we are committed to honouring them without requiring you to jump through hoops.
+  </p>
+  <p>
+    <strong>Access and correction.</strong> You can view all data the app has recorded about you at any time within the app itself. If you believe any record is inaccurate, you can correct it directly in the app or contact us at matttyjarvis2000@icloud.com and we will correct it on the server.
+  </p>
+  <p>
+    <strong>Withdrawal of consent.</strong> You may withdraw consent for cloud sync at any time in your profile settings. You may also request that we stop processing your data entirely by deleting your account. Withdrawing consent for cloud sync does not affect data stored locally on your device.
+  </p>
+  <p>
+    <strong>Portability.</strong> You can export all of your data as a JSON file at any time from the profile screen. The export includes every daily log, supplement record, and account detail we hold — both locally and on the server.
+  </p>
+  <p>
+    <strong>Complaint escalation.</strong> If you believe we have not handled your personal information in accordance with PIPEDA or applicable provincial law, you have the right to file a complaint with the Office of the Privacy Commissioner of Canada (OPC) at <a href="https://www.priv.gc.ca" style="color: #2563eb;">www.priv.gc.ca</a>. BC residents may also contact the Office of the Information and Privacy Commissioner for BC at <a href="https://www.oipc.bc.ca" style="color: #2563eb;">www.oipc.bc.ca</a>.
+  </p>
+
+  <h2 style="font-size: 1.2rem; margin-top: 2rem;">7. Communications and CASL</h2>
+  <p>
+    We do not send marketing emails, newsletters, or promotional messages of any kind. The only communications we send are transactional push notifications — specifically, supplement reminders and morning motivation prompts — and only when you have explicitly enabled notifications inside the app. You can turn all notifications off at any time in your device's system settings or from the app's profile screen. We have no mailing list and will not add you to one.
+  </p>
+
+  <h2 style="font-size: 1.2rem; margin-top: 2rem;">8. Children</h2>
+  <p>
+    Forge75 is a challenge programme designed for adults. It is not directed at children under the age of 13, and we do not knowingly collect personal information from children. If you believe a child under 13 has created an account, please contact us at matttyjarvis2000@icloud.com and we will delete the account promptly.
+  </p>
+
+  <h2 style="font-size: 1.2rem; margin-top: 2rem;">9. Changes to This Policy</h2>
+  <p>
+    If we make material changes to this policy — for example, if we add a new third-party service or change where data is stored — we will update the effective date at the top of this page and, where appropriate, notify you via an in-app notice. Continued use of the app after a change is posted constitutes acceptance of the revised policy. We encourage you to review this page periodically.
+  </p>
+
+  <h2 style="font-size: 1.2rem; margin-top: 2rem;">10. Contact</h2>
+  <p>
+    For any privacy-related questions, requests, or complaints, please email our privacy officer at <a href="mailto:matttyjarvis2000@icloud.com" style="color: #2563eb;">matttyjarvis2000@icloud.com</a>. We will respond within 30 days, as required by PIPEDA.
+  </p>
+
+  <hr style="border: none; border-top: 1px solid #e5e7eb; margin: 2.5rem 0;" />
+  <p style="font-size: 0.85rem; color: #6b7280;">Forge75 — operated by Mattty Jarvis, British Columbia, Canada. Effective date: May 27, 2026.</p>
+
+</body>
+</html>
